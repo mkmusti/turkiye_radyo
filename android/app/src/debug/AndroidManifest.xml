@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.karaosman.turkiye_radyo">
+    <!-- Flutter'ın debug modda internet izni vb. için gereklidir -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>
