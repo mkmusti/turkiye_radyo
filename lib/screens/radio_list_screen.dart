@@ -14,10 +14,10 @@ class RadioListScreen extends StatefulWidget {
   final String province;
   final String? region;
   const RadioListScreen({
-    Key? key,
+    super.key,
     required this.province,
     this.region,
-  }) : super(key: key);
+  });
   @override
   State<RadioListScreen> createState() => _RadioListScreenState();
 }
@@ -178,7 +178,7 @@ class _RadioListScreenState extends State<RadioListScreen> {
     if (index < 0 || index >= queue.length) {
       print('❌ HATA: Geçersiz index: $index');
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
+        const SnackBar(
           content: Text('Radyo seçilemedi: Geçersiz konum'),
           backgroundColor: Colors.red,
         ),
@@ -214,7 +214,7 @@ class _RadioListScreenState extends State<RadioListScreen> {
     final Color glassColor = Colors.white.withOpacity(0.1);
     final Color glassBorderColor = Colors.white.withOpacity(0.2);
     final Color accentColor = Theme.of(context).colorScheme.secondary;
-    final Color iconColor = Colors.white70;
+    const Color iconColor = Colors.white70;
 
     return Scaffold(
       appBar: AppBar(
@@ -243,8 +243,8 @@ class _RadioListScreenState extends State<RadioListScreen> {
               style: const TextStyle(color: Colors.white), // Yazı rengi
               decoration: InputDecoration(
                 hintText: 'Radyo ara...',
-                hintStyle: TextStyle(color: iconColor), // Hint rengi
-                prefixIcon: Icon(Icons.search, color: iconColor), // İkon rengi
+                hintStyle: const TextStyle(color: iconColor), // Hint rengi
+                prefixIcon: const Icon(Icons.search, color: iconColor), // İkon rengi
 
                 filled: true,
                 fillColor: glassColor, // Camsı dolgu rengi

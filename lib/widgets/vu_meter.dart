@@ -7,11 +7,11 @@ class VUMeter extends StatefulWidget {
   final Color inactiveColor;
 
   const VUMeter({
-    Key? key,
+    super.key,
     this.amplitudeStream,
     this.activeColor = Colors.green,
     this.inactiveColor = Colors.grey,
-  }) : super(key: key);
+  });
 
   @override
   State<VUMeter> createState() => _VUMeterState();

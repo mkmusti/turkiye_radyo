@@ -7,7 +7,7 @@ import 'package:turkiye_radyo/screens/faq_screen.dart';
 import 'package:turkiye_radyo/screens/feedback_screen.dart';
 
 class HelpScreen extends StatefulWidget { // YENİ: StatefulWidget'e dönüştü
-  const HelpScreen({Key? key}) : super(key: key);
+  const HelpScreen({super.key});
   @override
   State<HelpScreen> createState() => _HelpScreenState(); // YENİ
 }

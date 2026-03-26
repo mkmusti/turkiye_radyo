@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'dart:convert';
-import 'dart:math' as math;
 import '../models/map_level.dart';
 
 class TurkeyMapWidget extends StatefulWidget {
@@ -12,13 +11,13 @@ class TurkeyMapWidget extends StatefulWidget {
   final Function(String) onProvinceTap;
 
   const TurkeyMapWidget({
-    Key? key,
+    super.key,
     required this.currentLevel,
     this.selectedRegion,
     this.selectedProvince,
     required this.onRegionTap,
     required this.onProvinceTap,
-  }) : super(key: key);
+  });
 
   @override
   State<TurkeyMapWidget> createState() => _TurkeyMapWidgetState();

@@ -1,7 +1,7 @@
 name: turkiye_radyo
 description: Türkiye İnteraktif Radyo Uygulaması
 publish_to: 'none'
-version: 1.0.0+2  #1 Gönderildi 2 Gönderilecek
+version: 1.0.0+3  #3 Gönderildi 4 Gönderilecek
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
@@ -34,6 +34,7 @@ dependencies:
   google_mobile_ads: ^5.1.0 # <-- REKLAM İÇİN EKLENDİ
   url_launcher: ^6.3.1
 
+  rxdart: any
 dev_dependencies:
   flutter_test:
     sdk: flutter

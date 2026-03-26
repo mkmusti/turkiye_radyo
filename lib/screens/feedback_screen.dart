@@ -5,7 +5,7 @@ import 'package:google_mobile_ads/google_mobile_ads.dart'; // YENİ EKLENDİ
 import 'package:url_launcher/url_launcher.dart';
 
 class FeedbackScreen extends StatefulWidget { // YENİ: StatefulWidget'e dönüştü
-  const FeedbackScreen({Key? key}) : super(key: key);
+  const FeedbackScreen({super.key});
 
   @override
   State<FeedbackScreen> createState() => _FeedbackScreenState(); // YENİ
@@ -52,7 +52,7 @@ class _FeedbackScreenState extends State<FeedbackScreen> { // YENİ
   Future<void> _launchEmail(BuildContext context, String subject) async {
     final Uri emailUri = Uri(
       scheme: 'mailto',
-      path: 'destek@turkiyeradyo.com',
+      path: 'mkmusti@gmail.com',
       query: 'subject=${Uri.encodeComponent(subject)}',
     );
     try {

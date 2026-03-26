@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 class FaqScreen extends StatefulWidget {
-  const FaqScreen({Key? key}) : super(key: key);
+  const FaqScreen({super.key});
   @override
   State<FaqScreen> createState() => _FaqScreenState();
 }
@@ -57,9 +57,9 @@ class _FaqScreenState extends State<FaqScreen> {
         Expanded(
         child: ListView(
         padding: const EdgeInsets.all(16.0),
-        children: [
+        children: const [
     // **** YENİ: MİNİ OYNATICI SORUSU ****
-    const ExpansionTile(
+    ExpansionTile(
     leading: Icon(Icons.play_circle_outline),
     title: Text('Harita ekranının altındaki oynatıcı nedir?'),
     children: [
@@ -71,10 +71,10 @@ class _FaqScreenState extends State<FaqScreen> {
     ),
     ],
     ),
-    const Divider(),
+    Divider(),
 
     // **** YENİ: GÖRSELLEŞTİRİCİ SORUSU ****
-    const ExpansionTile(
+    ExpansionTile(
     leading: Icon(Icons.bar_chart_outlined),
     title: Text('Radyo çalarken çıkan grafik/çubuk ikonları nedir?'),
     children: [
@@ -86,10 +86,10 @@ class _FaqScreenState extends State<FaqScreen> {
     ),
     ],
     ),
-    const Divider(),
+    Divider(),
 
     // **** GÜNCELLENDİ: ARKA PLAN SORUSU (Pil uyarısı hakkında) ****
-    const ExpansionTile(
+    ExpansionTile(
     leading: Icon(Icons.stop_circle_outlined),
     title: Text('Uygulama arka plandayken müzik neden duruyor?'),
     children: [
@@ -101,10 +101,10 @@ class _FaqScreenState extends State<FaqScreen> {
     ),
     ],
     ),
-    const Divider(),
+    Divider(),
 
     // **** GÜNCELLENDİ: RADYO ÇALMIYOR SORUSU ****
-    const ExpansionTile(
+    ExpansionTile(
     leading: Icon(Icons.music_off_outlined),
     title: Text('Radyo çalmaya başlamıyor veya hata veriyor.'),
     children: [
@@ -116,9 +116,9 @@ class _FaqScreenState extends State<FaqScreen> {
     ),
     ],
     ),
-    const Divider(),
+    Divider(),
 
-    const ExpansionTile(
+    ExpansionTile(
     leading: Icon(Icons.search_off),
     title: Text('Aradığım ilde neden radyo bulamıyorum?'),
     children: [

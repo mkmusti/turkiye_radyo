@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart'; // YENİ EKLENDİ
 
 class AboutScreen extends StatefulWidget { // YENİ: StatefulWidget'e dönüştü
-  const AboutScreen({Key? key}) : super(key: key);
+  const AboutScreen({super.key});
   @override
   State<AboutScreen> createState() => _AboutScreenState(); // YENİ
 }

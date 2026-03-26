@@ -7,11 +7,11 @@ class SpectrumAnalyzer extends StatefulWidget {
   final int barCount;
 
   const SpectrumAnalyzer({
-    Key? key,
+    super.key,
     this.frequencyData,
     this.barColor = Colors.blue,
     this.barCount = 20,
-  }) : super(key: key);
+  });
 
   @override
   State<SpectrumAnalyzer> createState() => _SpectrumAnalyzerState();

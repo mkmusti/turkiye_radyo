@@ -81,7 +81,7 @@ Future<void> main() async {
 }
 
 class TurkiyeRadyoApp extends StatelessWidget {
-  const TurkiyeRadyoApp({Key? key}) : super(key: key);
+  const TurkiyeRadyoApp({super.key});
   @override
   Widget build(BuildContext context) {
 
@@ -153,7 +153,7 @@ class TurkiyeRadyoApp extends StatelessWidget {
 }
 
 class SplashScreen extends StatefulWidget {
-  const SplashScreen({Key? key}) : super(key: key);
+  const SplashScreen({super.key});
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
@@ -239,7 +239,7 @@ class _SplashScreenState extends State<SplashScreen>
                         ),
                       ],
                     ),
-                    child: Icon(
+                    child: const Icon(
                       Icons.radio,
                       size: 80,
                       color: Colors.deepPurple, // Renk güncellendi

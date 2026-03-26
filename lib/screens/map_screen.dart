@@ -7,7 +7,6 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:turkiye_radyo/screens/help_screen.dart';
 import 'package:turkiye_radyo/services/audio_player_service.dart';
-import 'package:turkiye_radyo/services/radio_api_service.dart';
 import 'package:turkiye_radyo/services/recently_played_service.dart';
 import '../models/radio_station.dart';
 import '../widgets/turkey_map.dart';
@@ -17,7 +16,7 @@ import 'radio_list_screen.dart';
 import 'player_screen.dart';
 
 class MapScreen extends StatefulWidget {
-  const MapScreen({Key? key}) : super(key: key);
+  const MapScreen({super.key});
   @override
   State<MapScreen> createState() => _MapScreenState();
 }
